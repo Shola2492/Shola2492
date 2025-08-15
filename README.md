@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi I'm Gbenga 👋
+I'm a Data Analyst
 
-<!--
-**Shola2492/Shola2492** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔍💡 My Toolkit 
+🛠️ Excel + Power BI | 
+🌱 Currently learning Python + SQL
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 What I Do
+- Clean messy data (Power Query, bit of SQL)  
+- Build interactive dashboards (Power BI, Excel)  
+- Uncover actionable insights (Pivot Tables, DAX)  
+
+Expanding Skills
+📌 Python (Pandas) | 📌 Tableau |
+📌 Machine Learning 
+
+# i'm looking to collaborate on Data Analysis Projects
+
+💌 How to reach me at gbengastephen2025@gmail.com
